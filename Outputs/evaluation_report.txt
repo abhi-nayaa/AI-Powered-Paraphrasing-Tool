@@ -1,0 +1,85 @@
+AI-POWERED PARAPHRASING TOOL
+FINAL TESTING AND EVALUATION REPORT
+
+1. INTRODUCTION
+
+The AI-Powered Paraphrasing Tool is a Python-based application that uses a pre-trained T5 transformer model to rewrite text while attempting to preserve its original meaning. The application also includes grammar checking and text evaluation features.
+
+2. TESTING OBJECTIVES
+
+- Verify that the application accepts user input.
+- Check whether the T5 model generates paraphrased text.
+- Test grammar and spelling detection.
+- Evaluate semantic similarity and lexical overlap.
+- Verify that empty input is handled correctly.
+
+3. TEST RESULTS
+
+Test Case 1: Normal paragraph
+- Status: Passed
+- Semantic Similarity: 0.9942
+- BLEU: 84.0575
+- ROUGE-1: 1.0000
+- ROUGE-2: 1.0000
+- ROUGE-L: 1.0000
+
+Test Case 2: Machine learning paragraph
+- Status: Passed
+- Semantic Similarity: 0.9947
+- BLEU: 87.0850
+- ROUGE-1: 0.9630
+- ROUGE-2: 0.9231
+- ROUGE-L: 0.9630
+
+Test Case 3: Short sentence
+- Status: Passed
+- Semantic Similarity: 1.0000
+- BLEU: 100.0000
+- ROUGE-1: 1.0000
+- ROUGE-2: 1.0000
+- ROUGE-L: 1.0000
+
+Test Case 4: Paragraph containing grammar errors
+- Status: Partial
+- Semantic Similarity: 0.9753
+- BLEU: 60.2527
+- ROUGE-1: 0.9333
+- ROUGE-2: 0.8571
+- ROUGE-L: 0.9333
+- Observation: The grammar checker detected an issue, but the corrected output retained grammatical errors.
+
+Test Case 5: Empty input
+- Status: Passed
+- Expected result: The application displays an error message asking the user to enter text.
+
+4. EVALUATION METRICS
+
+Semantic Similarity:
+Measures the semantic relationship between the original and generated text.
+
+BLEU:
+Measures the overlap of words and phrases between the generated text and the original input.
+
+ROUGE:
+Measures lexical overlap using unigram, bigram, and longest common subsequence comparisons.
+
+Note: BLEU and ROUGE scores in this project use the original input as the reference. They are not independent measures of paraphrasing accuracy or originality.
+
+5. OBSERVATIONS
+
+- The application successfully processed the tested inputs.
+- Semantic similarity remained high across all four text-generation tests.
+- The model sometimes generated text very similar to the original input.
+- Grammar correction did not fix every error in the tested incorrect paragraph.
+- Empty input handling worked as expected.
+
+6. LIMITATIONS
+
+- Paraphrase diversity needs improvement.
+- Grammar correction is not completely reliable.
+- Evaluation would be more meaningful with human-written reference paraphrases.
+- The model may require additional time to load on systems without a GPU.
+
+7. CONCLUSION
+
+The testing demonstrates that the application successfully integrates text preprocessing, transformer-based paraphrase generation, grammar checking, and NLP evaluation metrics. Further improvements are required to increase paraphrase diversity and grammar correction reliability.

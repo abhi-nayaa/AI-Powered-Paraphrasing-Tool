@@ -1,0 +1,236 @@
+============================================================
+       AI-POWERED PARAPHRASING TOOL
+============================================================
+Preserve Meaning | Improve Clarity | Check Quality
+============================================================
+
+Enter the text you want to paraphrase.
+Press Enter on an empty line to finish:
+
+Artificial intelligence is becoming an important part of modern technology. It helps people solve complex problems, improve productivity, and automate different tasks. Many industries use artificial intelligence to make their work easier and more efficient.
+
+
+[1] Preprocessing text...
+Text preprocessing completed.
+
+[2] Generating paraphrased text...
+Paraphrasing completed.
+
+[3] Checking grammar and spelling...
+Grammar checking completed.
+
+Detected grammar/spelling errors: 1
+
+[4] Evaluating paraphrased text...
+It is recommended to enable `effective_order` for sentence-level BLEU.
+
+============================================================
+              PARAPHRASING RESULTS
+============================================================
+
+ORIGINAL TEXT:
+Artificial intelligence is becoming an important part of modern technology. It helps people solve complex problems, improve productivity, and automate different tasks. Many industries use artificial intelligence to make their work easier and more efficient.
+
+GENERATED PARAPHRASED TEXT:
+Artificial intelligence is becoming an important part of modern technology: it helps people solve complex problems, improve productivity and automate different tasks. Many industries use artificial intelligence to make their work easier and more efficient .
+
+GRAMMAR-CORRECTED TEXT:
+Artificial intelligence is becoming an important part of modern technology: it helps people solve complex problems, improve productivity and automate different tasks. Many industries use artificial intelligence to make their work easier and more efficient.
+
+------------------------------------------------------------
+              EVALUATION REPORT
+------------------------------------------------------------
+Semantic Similarity: 0.9942
+BLEU Score: 84.0575
+
+ROUGE Scores:
+ROUGE-1 : 1.0
+ROUGE-2 : 1.0
+ROUGE-L : 1.0
+
+============================================================
+          PROCESS COMPLETED SUCCESSFULLY
+============================================================
+(.venv) PS C:\Users\abhin\AI_Paraphrasing_Tool> python main.py
+Loading T5 paraphrasing model...
+Loading weights: 100%|████████████████████████████████| 257/257 [00:00<00:00, 281.89it/s]
+T5 model loaded successfully!
+Loading evaluation model...
+Loading weights: 100%|███████████████████████████████| 103/103 [00:00<00:00, 1939.47it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Evaluation model loaded successfully!
+============================================================
+       AI-POWERED PARAPHRASING TOOL
+============================================================
+Preserve Meaning | Improve Clarity | Check Quality
+============================================================
+
+Enter the text you want to paraphrase.
+Press Enter on an empty line to finish:
+
+Machine learning is a branch of artificial intelligence that enables computers to learn from data. It helps systems identify patterns and make predictions without being explicitly programmed.
+
+
+[1] Preprocessing text...
+Text preprocessing completed.
+
+[2] Generating paraphrased text...
+Paraphrasing completed.
+
+[3] Checking grammar and spelling...
+Grammar checking completed.
+
+Detected grammar/spelling errors: 1
+
+[4] Evaluating paraphrased text...
+It is recommended to enable `effective_order` for sentence-level BLEU.
+
+============================================================
+              PARAPHRASING RESULTS
+============================================================
+
+ORIGINAL TEXT:
+Machine learning is a branch of artificial intelligence that enables computers to learn from data. It helps systems identify patterns and make predictions without being explicitly programmed.
+
+GENERATED PARAPHRASED TEXT:
+Machine learning is a branch of artificial intelligence that enables computers to learn from data and helps systems identify patterns and make predictions without being explicitly programmed .
+
+GRAMMAR-CORRECTED TEXT:
+Machine learning is a branch of artificial intelligence that enables computers to learn from data and helps systems identify patterns and make predictions without being explicitly programmed.
+
+------------------------------------------------------------
+              EVALUATION REPORT
+------------------------------------------------------------
+Semantic Similarity: 0.9947
+BLEU Score: 87.085
+
+ROUGE Scores:
+ROUGE-1 : 0.963
+ROUGE-2 : 0.9231
+ROUGE-L : 0.963
+
+============================================================
+          PROCESS COMPLETED SUCCESSFULLY
+============================================================
+(.venv) PS C:\Users\abhin\AI_Paraphrasing_Tool> python main.py
+Loading T5 paraphrasing model...
+Loading weights: 100%|████████████████████████████████| 257/257 [00:01<00:00, 241.42it/s]
+T5 model loaded successfully!
+Loading evaluation model...
+Loading weights: 100%|███████████████████████████████| 103/103 [00:00<00:00, 1452.76it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Evaluation model loaded successfully!
+============================================================
+       AI-POWERED PARAPHRASING TOOL
+============================================================
+Preserve Meaning | Improve Clarity | Check Quality
+============================================================
+
+Enter the text you want to paraphrase.
+Press Enter on an empty line to finish:
+
+Technology makes our lives easier.
+
+
+[1] Preprocessing text...
+Text preprocessing completed.
+
+[2] Generating paraphrased text...
+Paraphrasing completed.
+
+[3] Checking grammar and spelling...
+Grammar checking completed.
+
+Detected grammar/spelling errors: 0
+
+[4] Evaluating paraphrased text...
+It is recommended to enable `effective_order` for sentence-level BLEU.
+
+============================================================
+              PARAPHRASING RESULTS
+============================================================
+
+ORIGINAL TEXT:
+Technology makes our lives easier.
+
+GENERATED PARAPHRASED TEXT:
+Technology makes our lives easier.
+
+GRAMMAR-CORRECTED TEXT:
+Technology makes our lives easier.
+
+------------------------------------------------------------
+              EVALUATION REPORT
+------------------------------------------------------------
+Semantic Similarity: 1.0
+BLEU Score: 100.0
+
+ROUGE Scores:
+ROUGE-1 : 1.0
+ROUGE-2 : 1.0
+ROUGE-L : 1.0
+
+============================================================
+          PROCESS COMPLETED SUCCESSFULLY
+============================================================
+(.venv) PS C:\Users\abhin\AI_Paraphrasing_Tool> python main.py
+Loading T5 paraphrasing model...
+Loading weights: 100%|████████████████████████████████| 257/257 [00:00<00:00, 299.03it/s]
+T5 model loaded successfully!
+Loading evaluation model...
+Loading weights: 100%|███████████████████████████████| 103/103 [00:00<00:00, 1932.95it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Evaluation model loaded successfully!
+============================================================
+       AI-POWERED PARAPHRASING TOOL
+============================================================
+Preserve Meaning | Improve Clarity | Check Quality
+============================================================
+
+Enter the text you want to paraphrase.
+Press Enter on an empty line to finish:
+
+Artificial intelligence help people to solving difficult problems. It make our work easier and faster.
+
+
+[1] Preprocessing text...
+Text preprocessing completed.
+
+[2] Generating paraphrased text...
+Paraphrasing completed.
+
+[3] Checking grammar and spelling...
+Grammar checking completed.
+
+Detected grammar/spelling errors: 1
+
+[4] Evaluating paraphrased text...
+It is recommended to enable `effective_order` for sentence-level BLEU.
+
+============================================================
+              PARAPHRASING RESULTS
+============================================================
+
+ORIGINAL TEXT:
+Artificial intelligence help people to solving difficult problems. It make our work easier and faster.
+
+GENERATED PARAPHRASED TEXT:
+Artificial intelligence help people to solve difficult problems and make our work easier and faster .
+
+GRAMMAR-CORRECTED TEXT:
+Artificial intelligence help people to solve difficult problems and make our work easier and faster.
+
+------------------------------------------------------------
+              EVALUATION REPORT
+------------------------------------------------------------
+Semantic Similarity: 0.9753
+BLEU Score: 60.2527
+
+ROUGE Scores:
+ROUGE-1 : 0.9333
+ROUGE-2 : 0.8571
+ROUGE-L : 0.9333
+
+============================================================
+          PROCESS COMPLETED SUCCESSFULLY
+============================================================

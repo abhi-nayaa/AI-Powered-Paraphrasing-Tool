@@ -1,0 +1,11 @@
+torch
+transformers
+sentencepiece
+nltk
+language-tool-python
+sentence-transformers
+evaluate
+rouge-score
+sacrebleu
+protobuf
+tiktoken
